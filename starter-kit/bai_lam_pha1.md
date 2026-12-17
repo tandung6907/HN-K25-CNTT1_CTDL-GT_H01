@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên:*Nguyễn Tấn Dũng*
 - **Lớp:*KS25-CNTT1*
-- **Link repository:**
+- **Link repository:*https://github.com/tandung6907/HN-K25-CNTT1_CTDL-GT_H01*
 - **Hệ điều hành (Windows/macOS):*Windows*
 - **Phiên bản Python (gõ `python --version`):*Python 3.14.6*
 

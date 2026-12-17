@@ -3,8 +3,8 @@
 - **Mã đề:** 10
 - **Họ tên:*Nguyễn Tấn Dũng*
 - **Lớp:*KS25-CNTT1*
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Link repository:*https://github.com/tandung6907/HN-K25-CNTT1_CTDL-GT_H01*
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):*Claude*
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.6. Máy rời hàng chờ
